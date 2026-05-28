@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glosario IA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <main class="layout">
+    <header class="hero">
+      <div class="brand-block">
+        <div class="logo-slot">
+          <img class="brand-logo" src="logo.png" alt="Logo Centro de Excelencia de IA Iberia" />
+        </div>
+        <div>
+          <p class="eyebrow">Centro de Excelencia de IA Iberia</p>
+          <h1 id="pageTitle">Glosario de Inteligencia Artificial</h1>
+          <p class="subtitle">Directorio navegable de términos técnicos con búsqueda rápida e índice alfabético.</p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <label for="searchBox">Buscar término, alias o definición</label>
+        <input id="searchBox" type="search" placeholder="Ejemplo: RAG, embedding, agente" autocomplete="off" />
+        <p id="resultsInfo" aria-live="polite"></p>
+      </div>
+    </header>
+
+    <section class="alphabet" aria-label="Índice alfabético" id="alphabetNav"></section>
+
+    <section class="grid-shell" aria-label="Grid del glosario">
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Término</th>
+              <th scope="col">Término alternativo</th>
+              <th scope="col">Definición</th>
+            </tr>
+          </thead>
+          <tbody id="gridBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <template id="emptyStateTemplate">
+    <tr class="empty-row">
+      <td colspan="3">No hay resultados para la búsqueda actual.</td>
+    </tr>
+  </template>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
